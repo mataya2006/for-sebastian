@@ -1,0 +1,44 @@
+.dashboard-content {
+  padding: 20px;
+}
+
+.dashboard-content h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.stats-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  text-align: center;
+  flex: 1;
+  min-width: 250px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  color: #555;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 36px;
+  font-weight: bold;
+  color: #3498db; /* Blue */
+  margin: 0;
+}
